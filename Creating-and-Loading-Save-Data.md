@@ -1,5 +1,3 @@
-# Creating and Loading Save Data
-
 When you first open the calculator, you likely do not have any save data. Save data is stored in the '_data/_saves/' directory. If you have no saves in here, you'll be brought to the 'Create Save Data' page.
 
 ## Creating Save Data
