@@ -19,7 +19,7 @@ All save data and setting files are stored as .json files. If you need to make e
   * Key: String. Lower case, sanitized name of the battle.
   * Value: Struct - BattleEntry. Battle Entry data.
     * type
-      * Int (Enum). The BattleType of the entry.
+      * Int (Enum - BattleType). The BattleType of the entry.
       * 0 - Spirit
       * 1 - Fighter
       * 2 - Boss
